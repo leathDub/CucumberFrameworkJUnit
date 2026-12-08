@@ -16,5 +16,5 @@ import org.junit.runner.RunWith;
                 "json:target/cucumber-junit.json"
         }
 )
-public class JUnitTestRunner {
+public class JUnitTestRunnerTest {
 }
